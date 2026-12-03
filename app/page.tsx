@@ -29,12 +29,12 @@ export default function Home() {
         <Card icon={iconTarif} title="Tarifs et remboursement">
           <div className="flex flex-col gap-2 w-full">
             <div className="flex flex-row gap-2 justify-between w-full">
-                <span>Consultation d'ostéopathie</span>
+                <span>Consultation d&apos;ostéopathie</span>
                 <span className="font-bold min-w-fit">55 €</span>
             </div>
 
             <div className="flex flex-row gap-2 justify-between w-full">
-                <span>Consultation d'ostéopathie en pédiatrie et périnatalité (0 à 12 ans + femme enceinte)</span>
+                <span>Consultation d&apos;ostéopathie en pédiatrie et périnatalité (0 à 12 ans + femme enceinte)</span>
                 <span className="font-bold min-w-fit">45 €</span>
             </div>
 
@@ -43,7 +43,7 @@ export default function Home() {
             </p>
 
             <p>
-              Les séances ne sont pas remboursées par l'Assurance maladie, mais de nombreuses mutuelles en
+              Les séances ne sont pas remboursées par l&apos;Assurance maladie, mais de nombreuses mutuelles en
               prennent une partie en charge.
             </p>
 
