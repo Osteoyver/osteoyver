@@ -1,87 +1,62 @@
 import Image from "next/image";
 import Link from 'next/link';
-import { FaHardHat, FaCalendarAlt, FaClock, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaEuroSign } from "react-icons/fa";
+import TopBar from '../component/topBar';
+import Presentation from '../component/presentation';
+import Seance from '../component/seance';
+import Population from '../component/populations';
+import Cabinet from '../component/cabinet';
+import Card from '../component/card';
+import Avis from '../component/avis';
+import Instagram from '../component/instagram';
 
 export default function Home() {
+  const iconTarif = (
+      <FaEuroSign className='w-14 h-14 fill-[#ae6e65] text-[#ae6e65]'/>
+  );
+
   return (
-    <div className="min-h-screen bg-[#ae6e65] flex flex-col items-center justify-center text-white px-6 font-sans">
-      {/* Titre avec casques */}
-      <div className="flex items-center mb-6 text-3xl font-bold">
-        <FaHardHat className="mr-4 text-yellow-500" />
-        <h1 className="text-center">Site en cours de construction...</h1>
-        <FaHardHat className="ml-4 text-yellow-500" />
+    <main className="mx-4 flex flex-col gap-6">
+      <TopBar />
+
+      <Presentation />
+
+      <Seance />
+      
+      <Population />
+
+      <div className='flex self-center xl:w-1/2'>
+        <Card icon={iconTarif} title="Tarifs et remboursement">
+          <div className="flex flex-col gap-2 w-full">
+            <div className="flex flex-row gap-2 justify-between w-full">
+                <span>Consultation d'ostéopathie</span>
+                <span className="font-bold min-w-fit">55 €</span>
+            </div>
+
+            <div className="flex flex-row gap-2 justify-between w-full">
+                <span>Consultation d'ostéopathie en pédiatrie et périnatalité (0 à 12 ans + femme enceinte)</span>
+                <span className="font-bold min-w-fit">45 €</span>
+            </div>
+
+            <p>
+              Paiement par chèque, espèces ou virement (carte bancaire et carte Vitale non acceptées).
+            </p>
+
+            <p>
+              Les séances ne sont pas remboursées par l'Assurance maladie, mais de nombreuses mutuelles en
+              prennent une partie en charge.
+            </p>
+
+            <p>Une facture vous est remise à chaque consultation.</p>
+          </div>
+        </Card>
       </div>
 
-      <div className="flex items-center gap-24">
-        {/* Image illustrative */}
-        <Image
-          className="mt-12 mb-12 rounded-full"
-          src="/pro.jpg"
-          alt="Votre professionelle"
-          width={180}
-          height={38}
-          priority
-        />
+      <Cabinet />
 
-        <Image
-          className="self-center"
-          src="/qr-code.svg"
-          alt="QR Code"
-          width={180}
-          height={38}
-          priority
-        />
-      </div>
+      <Avis />
 
-      {/* Blocs d'information */}
-      <div className="flex gap-6 justify-center text-[#ae6e65] fade-in-up">
-        {/* Bloc 1 */}
-        <div className="bg-white px-6 py-4 rounded-lg shadow-md hover:scale-105 transition max-w-sm w-full fade-in-up flex flex-col">
-          <div className="flex items-center gap-2 mb-2 text-lg font-bold">
-            <FaCalendarAlt />
-            <h2>Prendre rendez-vous</h2>
-          </div>
-          <p>
-            Doctolib :
-            <Link
-              className="underline ml-2 mr-2"
-              href="https://www.doctolib.fr/osteopathe/saint-georges-des-groseillers/eva-yver"
-            >
-              YVER Eva
-            </Link>
-            <br />
-            ou scannez le QR Code ci-dessus !
-            <br />
-            Tél : 06.08.31.80.73
-          </p>
-        </div>
-
-        {/* Bloc 2 */}
-        <div className="bg-white px-6 py-4 rounded-lg shadow-md hover:scale-105 transition max-w-sm w-full fade-in-up">
-          <div className="flex items-center gap-2 mb-2 text-lg font-bold">
-            <FaClock />
-            <h2>Horaires</h2>
-          </div>
-          <p>
-            Du lundi au vendredi : 10h - 20h30
-            <br />
-            Samedi : 8h - 14h
-          </p>
-        </div>
-
-        {/* Bloc 3 */}
-        <div className="bg-white px-6 py-4 rounded-lg shadow-md hover:scale-105 transition max-w-sm w-full fade-in-up">
-          <div className="flex items-center gap-2 mb-2 text-lg font-bold">
-            <FaMapMarkerAlt />
-            <h2>Adresse</h2>
-          </div>
-          <p>
-            2 rue de Gaspré
-            <br />
-            61100 Saint-Georges-des-Groseillers, France
-          </p>
-        </div>
-      </div>
-    </div>
+      <Instagram />
+    </main>
   );
 }

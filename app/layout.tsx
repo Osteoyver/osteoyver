@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ostéopathe YVER",
   description: "Bienvenue sur le site de Eva YVER, ostéophathe à St Georges des Groseillers",
+  viewport: "width=device-width, initial-scale=1",
 };
 
 export default function RootLayout({
