@@ -1,5 +1,3 @@
-import Image from "next/image";
-import Link from 'next/link';
 import { FaEuroSign } from "react-icons/fa";
 import TopBar from '../component/topBar';
 import Presentation from '../component/presentation';
